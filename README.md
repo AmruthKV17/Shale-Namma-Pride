@@ -150,7 +150,7 @@ The main objective of this project is to:
 
 # 👨‍💻 Developed By
 
-## Ramanand
+## Amruth
 Computer Science Engineering Student
 
 ---
